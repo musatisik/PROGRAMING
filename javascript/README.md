@@ -1,15 +1,13 @@
 # ⚡ JavaScript
 
-| Klasör · Složka · Folder | |
+JavaScript exercises: basic algorithms, data structures and small browser apps.
+
+| Folder | |
 |---|---|
-| `Calculator/` | Konsol hesap makinesi · Konzolová kalkulačka · Console calculator |
-| `LIFO-FIFO/` | Yığın ve kuyruk · Zásobník a fronta · Stack and queue |
-| `graf/` | Komşuluk matrisiyle DFS yol arama · Hledání cesty DFS · DFS path search on an adjacency matrix |
-| `evidence_osob/` | Kişi kaydı (ekle/düzenle/sil, localStorage) · Evidence osob · People registry (CRUD) |
-| `JS/1/` | İlk denemeler · První pokusy · First experiments |
+| `Calculator/` | Console calculator |
+| `LIFO-FIFO/` | Stack and queue |
+| `graf/` | DFS path search on an adjacency matrix |
+| `evidence_osob/` | People registry (add/edit/delete, localStorage) |
+| `JS/1/` | First experiments |
 
-**🇹🇷** JavaScript alıştırmaları: temel algoritmalar, veri yapıları ve tarayıcıda çalışan küçük uygulamalar.
-**🇨🇿** Cvičení v JavaScriptu: základní algoritmy, datové struktury a malé aplikace v prohlížeči.
-**🇬🇧** JavaScript exercises: basic algorithms, data structures and small browser apps.
-
-▶ `node Calculator/calculator.js` · `graf/index.html`, `evidence_osob/index.html` → open in a browser
+▶ `node Calculator/calculator.js` · open `graf/index.html` or `evidence_osob/index.html` in a browser
