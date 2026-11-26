@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Podpis TXT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Podpis TXT souboru</h1>
+
+    <input type="file" id="fileInput" accept=".txt">
+    
+    <textarea id="content" placeholder="Obsah souboru..."></textarea>
+
+    <input type="file" id="keyInput" accept=".pem">
+
+    <button onclick="signDocument()">Podepsat</button>
+
+    <textarea id="output" placeholder="Podepsaný dokument..."></textarea>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
